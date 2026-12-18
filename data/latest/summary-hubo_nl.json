@@ -1,8 +1,8 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "chains": {
   "hubo_nl": {
-   "error": "RuntimeError: hubo_nl discovery: all 17/17 product sitemaps failed to fetch - CI IP likely blocked, not raising silently as an empty catalog"
+   "error": "RuntimeError: hubo_nl discovery: all 16/16 product sitemaps failed to fetch - CI IP likely blocked, not raising silently as an empty catalog"
   }
  }
 }
