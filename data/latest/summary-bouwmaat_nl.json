@@ -1,8 +1,8 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "chains": {
   "bouwmaat_nl": {
-   "error": "RuntimeError: bouwmaat_nl discovery: all 55/55 product sitemaps failed to fetch - CI IP likely blocked, not raising silently as an empty catalog"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
