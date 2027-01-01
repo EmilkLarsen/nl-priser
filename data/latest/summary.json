@@ -2,10 +2,10 @@
  "date": "2027-01-01",
  "total_rows": 64442,
  "chains": {
-  "hubo_nl": {
+  "bouwmaat_nl": {
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "bouwmaat_nl": {
+  "hubo_nl": {
    "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
