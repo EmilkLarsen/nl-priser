@@ -1,12 +1,12 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "total_rows": 64442,
  "chains": {
-  "bouwmaat_nl": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "hubo_nl": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "RuntimeError: hubo_nl discovery: all 16/16 product sitemaps failed to fetch - CI IP likely blocked, not raising silently as an empty catalog"
+  },
+  "bouwmaat_nl": {
+   "error": "RuntimeError: bouwmaat_nl discovery: all 55/55 product sitemaps failed to fetch - CI IP likely blocked, not raising silently as an empty catalog"
   }
  }
 }
